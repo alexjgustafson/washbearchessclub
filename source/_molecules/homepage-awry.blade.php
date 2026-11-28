@@ -2,7 +2,7 @@
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center max-w-5xl mx-auto px-8 py-8 md:px-16">
         <div class="text-center md:text-left">
             <h2 class="text-3xl md:text-5xl font-bold block">Every Tuesday at Awry</h2>
-            <p class="py-2">Casual chess meetup.</p>
+            <p class="py-2">Casual chess meetup. Every week for over a year!</p>
             <p class="py-2"><span class="font-bold">Tuesdays</span> 6pm - 10pm</p>
             <address class="py-4">
                 <span class="font-bold block">Awry Brewing</span>
