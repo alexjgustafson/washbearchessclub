@@ -14,6 +14,8 @@
 
 @include('_molecules.homepage-yule-cat')
 
+@include('_molecules.homepage-t-shirt')
+
 @include('_molecules.homepage-awry')
 
 @include('_molecules.homepage-blitz')
