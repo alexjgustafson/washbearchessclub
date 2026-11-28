@@ -20,19 +20,15 @@
 
 @include('_molecules.homepage-tournaments')
 
-
-@include('_molecules.homepage-facebook')
-
-<div class="py-8 mb-2 text-center">
+<div class="py-8 mb-8 bg-indigo-300">
+<div class="mb-2 text-center">
     <h2 class="text-2xl font-bold accent">Get Email Updates</h2>
     <p>No spam here! Emails are usually once a month and have the essentials of the club's goings-on.</p>
 </div>
 
 <div x-data="{
     open: false,
-}"
-     class="mb-8"
->
+}">
     <!-- Mobile: go straight to the Google-hosted form, since the embedded iframe
          overflows small screens and hides the modal's close button. -->
     <div class="text-center my-8 block md:hidden">
@@ -59,5 +55,6 @@
             </button>
         </div>
     </div>
+</div>
 </div>
 @endsection
