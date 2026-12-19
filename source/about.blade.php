@@ -26,7 +26,7 @@
             <caption>Alex Gustafson awarding Jacob Johnson a winner's certificate and cash prize.</caption>
         </figure>
         <p>On December 1st, 2025, Alex became a US Chess Local Tournament Director.</p>
-        <p>On December 6th, 2025, the club sponsored a team for the KY Team Chess Championship earning 2.0 points in 4 rounds.</p>
+        <p>On December 6th, 2025, the club sponsored a team for the <a target="_blank" href="https://ratings.uschess.org/event/202512061173?section=1">2025 KY Team Chess Championship.</a></p>
         <figure class="text-sm italic">
             <p>
                 @img([
@@ -40,6 +40,10 @@
             </p>
             <caption>Members of the 2025 Kentucky Team Championship team. Left to right: Tyler Mathis, Trey Lemon, Alex Gustafson, and Bryan Miley</caption>
         </figure>
+        <p>In January 2026, the club began hosting tournaments at the Chess Education Foundation chess center on Brownsboro Road.</p>
+        <p>In February 2026, the club competed in the <a target="_blank" href="https://ratings.uschess.org/event/202602230113?section=2">US Amateur Team North</a> in Chicago, Illinois. Bryan Miley, Alex Gustafson, Tyler Mathis, and Nelson Penn played in the event.</p>
+        <p>In June 2026, Mitchell Smith began directing rated blitz tournaments at Mile Wide Beer Company.</p>
+        <p>In November 2026, Bryan Miley, Alex Gustafson, Andrew Whiteman, and Tyler Mathis represented Washbear Chess Club at the <a target="_blank" href="https://ratings.uschess.org/event/202611211143?section=1">2026 KY Team Chess Championship.</a></p>
 
         <h3>About Alex</h3>
         <ul>
