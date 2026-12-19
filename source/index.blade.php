@@ -16,11 +16,12 @@
 
 @include('_molecules.homepage-t-shirt')
 
+@include('_molecules.homepage-tournaments')
+
 @include('_molecules.homepage-awry')
 
 @include('_molecules.homepage-blitz')
 
-@include('_molecules.homepage-tournaments')
 
 <div class="py-8 mb-8 bg-indigo-300">
 <div class="mb-2 text-center">
